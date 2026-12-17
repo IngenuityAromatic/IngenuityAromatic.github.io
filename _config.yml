@@ -1,0 +1,6 @@
+title: Ingenuity Aromatic
+description: My personal blog
+author: Bas
+theme: minima
+plugins:
+  - jekyll-feed
