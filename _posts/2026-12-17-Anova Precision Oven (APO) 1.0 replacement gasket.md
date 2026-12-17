@@ -9,7 +9,7 @@ Being frustrated with Anova customer care not willing to send me a replacement g
 
 Needed:
 
-- Reschimica R PRO TECH 33 or similar silicone - you need ~20g
+- [Reschimica](https://www.reschimica.com/gb/silicone-rubbers/124-r-pro-tech-33-rubber-for-silicone-molds-for-jewelry.html) R PRO TECH 33 or similar silicone - need ~20g
 - 16 M4x20mm bolts + washers/nuts
 - Syringe 20ml or larger with luer lock or slip tip
 - PLA printed mold ([download from MakerWorld](https://makerworld.com/nl/models/3844021-anova-oven-replacement-gasket-mold#profileId-4441407))
