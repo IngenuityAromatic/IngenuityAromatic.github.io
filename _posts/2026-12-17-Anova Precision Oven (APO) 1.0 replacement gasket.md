@@ -8,13 +8,13 @@ Like many other APO owners I've experienced some issues with the APO 1.0 (I have
 Being frustrated with Anova customer care not willing to send me a replacement gasket I decided to make my own. to this end I used some simple PLA to print a mold. For casting I used some high temp tolerant 2 component silicone. I do own a chamber vacuum sealer that I could use to degass the mixed silicone prior to casting (which helps prevent air pockets - I havent tried without degassing).
 
 Needed:
-Reschimica R PRO TECH 33 or similar silicone - need ~20g
-16 M4x20mm bolts + washers/nuts
-Syringe 20ml or larger with luer lock or slip tip
-PLA printed mold
+- Reschimica R PRO TECH 33 or similar silicone - need ~20g
+- 16 M4x20mm bolts + washers/nuts
+- Syringe 20ml or larger with luer lock or slip tip
+- PLA printed mold
 
 Ideally:
-A vacuum machine/chamber to degass the silicone before casting.
+- A vacuum machine/chamber to degass the silicone before casting.
 
 Assemble and fix the mold with the bolts/nuts
 I used a bit of 3D print spay glue on the inside
