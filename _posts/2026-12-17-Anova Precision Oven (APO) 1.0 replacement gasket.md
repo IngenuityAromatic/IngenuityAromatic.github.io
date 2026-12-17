@@ -25,4 +25,4 @@ Insert the plunger and release any air trapped in the syringe.<br>
 Use the two larger holes to slowly fill the mold - excess silicone will emerge at the 8 small vent holes.<br>
 Allow an excess of silicone to form a "drop" on top of the holes.<br>
 Cure and open the mold, remove any excess silicone using a sharp knife.<br>
-Cure in your oven 1h @ 100C, 1h @ 150C, 1h @ 200C before installing the gasket.
+Cure in your oven 1h @ 100 °C (212 °F), 1h @ 150 °C (302 °F), 1h @ 200 °C (392 °F) before installing the gasket.
