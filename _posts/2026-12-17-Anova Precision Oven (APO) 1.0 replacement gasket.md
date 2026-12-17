@@ -12,7 +12,7 @@ Needed:
 - Reschimica R PRO TECH 33 or similar silicone - need ~20g
 - 16 M4x20mm bolts + washers/nuts
 - Syringe 20ml or larger with luer lock or slip tip
-- PLA printed mold ([download on MakerWorld](https://makerworld.com/nl/models/3844021-anova-oven-replacement-gasket-mold#profileId-4441407))
+- PLA printed mold ([download from MakerWorld](https://makerworld.com/nl/models/3844021-anova-oven-replacement-gasket-mold#profileId-4441407))
 Ideally:
 
 - A vacuum machine/chamber to degas the silicone before casting.
